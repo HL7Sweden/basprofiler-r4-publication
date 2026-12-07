@@ -1,0 +1,20 @@
+{
+  "website" : {
+    "style" : "fhir.layout",
+    "url" : "http://hl7.se/fhir/ig",
+    "server" : "apache",
+    "org" : "HL7 Sweden",
+    "search-template" : "searchform.template.html",
+    "index-template" : "index.template",
+    "clone-xml-json" : false
+  },
+  "feeds" : {
+    "package" : "package-feed.xml",
+    "publication" : "publication-feed.xml"
+  },
+  "layout-rules" : [{
+    "npm" : "hl7se.fhir.*",
+    "canonical" : "http://hl7.se/fhir/ig/{3}",
+    "destination" : "/{3}"
+  }]
+}
